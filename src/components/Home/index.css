@@ -1,0 +1,41 @@
+.home-background {
+  height: 100vh;
+  width: 100vw;
+}
+.spinner-contaier {
+  height: 100vh;
+  display: grid;
+  align-items: center;
+}
+.tab-continer {
+  box-shadow: 10px 10px 10px -15px black;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 100px;
+}
+
+.each-tab-item {
+  list-style-type: none;
+  cursor: pointer;
+  flex-wrap: 1;
+  flex-shrink: 0;
+  text-align: center;
+  padding: 10px;
+}
+.active-tab-item {
+  color: red;
+  border-bottom: 3px solid red;
+  font-weight: 600;
+}
+.button {
+  background-color: transparent;
+  border: none;
+  font-size: 15px;
+  font-family: Roboto;
+}
+.dishes-list-container {
+  list-style-type: none;
+  
+}
